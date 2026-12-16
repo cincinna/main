@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Библиотека" id="er">
+    <mxGraphModel grid="1" page="1" pageWidth="1190" pageHeight="842" pageScale="1" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cell2" value="БАЗЫ ДАННЫХ    /    ПРАКТИКА 02" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18.3" width="213.55664" height="19.6" as="geometry" />
+        </mxCell>
+        <mxCell id="cell3" value="ER-диаграмма     /     5 таблиц" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#466175;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="963.11035" y="18.3" width="186.88965" height="19.6" as="geometry" />
+        </mxCell>
+        <mxCell id="cell4" value="Библиотека" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#172F43;fontSize=37;" vertex="1" parent="1">
+          <mxGeometry x="40" y="36.15" width="198.40186" height="51.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell5" value="Одна запись в loans хранит историю одной выдачи. Номер читательского билета служит ключом читателя." style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="82.15" width="782.33008" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell6" value="" style="rounded=0;fillColor=#D2E0E7;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="115" width="1110" height="1.4" as="geometry" />
+        </mxCell>
+        <mxCell id="authors" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="40" y="162" width="291" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="cell8" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D2E0E7;" vertex="1" parent="authors">
+          <mxGeometry x="0" y="0" width="291" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="cell9" value="" style="rounded=0;fillColor=#183550;strokeColor=none;" vertex="1" parent="authors">
+          <mxGeometry x="0" y="0" width="291" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cell10" value="Авторы" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#FFFFFF;fontSize=17;" vertex="1" parent="authors">
+          <mxGeometry x="13" y="3.15" width="63.69824" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell11" value="authors" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#DBF0F7;fontSize=16;" vertex="1" parent="authors">
+          <mxGeometry x="13" y="24.7" width="69.57812" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell12" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="authors">
+          <mxGeometry x="1" y="50" width="289" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell13" value="PK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#315D84;fontSize=15.12;" vertex="1" parent="authors">
+          <mxGeometry x="12" y="56.444" width="24.31602" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell14" value="author_id" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="authors">
+          <mxGeometry x="86" y="53.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell15" value="full_name" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="authors">
+          <mxGeometry x="86" y="84.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="book_authors" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="429" y="162" width="332" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="cell17" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D2E0E7;" vertex="1" parent="book_authors">
+          <mxGeometry x="0" y="0" width="332" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="cell18" value="" style="rounded=0;fillColor=#006F69;strokeColor=none;" vertex="1" parent="book_authors">
+          <mxGeometry x="0" y="0" width="332" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cell19" value="Авторство" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#FFFFFF;fontSize=17;" vertex="1" parent="book_authors">
+          <mxGeometry x="13" y="3.15" width="82.88135" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell20" value="book_authors" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#DBF0F7;fontSize=16;" vertex="1" parent="book_authors">
+          <mxGeometry x="13" y="24.7" width="113.5625" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell21" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="book_authors">
+          <mxGeometry x="1" y="50" width="330" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell22" value="PK, FK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=15.12;" vertex="1" parent="book_authors">
+          <mxGeometry x="12" y="56.444" width="46.84098" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell23" value="book_isbn" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="book_authors">
+          <mxGeometry x="86" y="53.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell24" value="PK, FK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=15.12;" vertex="1" parent="book_authors">
+          <mxGeometry x="12" y="87.444" width="46.84098" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell25" value="author_id" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="book_authors">
+          <mxGeometry x="86" y="84.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="books" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="859" y="162" width="291" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="cell27" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D2E0E7;" vertex="1" parent="books">
+          <mxGeometry x="0" y="0" width="291" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="cell28" value="" style="rounded=0;fillColor=#183550;strokeColor=none;" vertex="1" parent="books">
+          <mxGeometry x="0" y="0" width="291" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cell29" value="Книги" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#FFFFFF;fontSize=17;" vertex="1" parent="books">
+          <mxGeometry x="13" y="3.15" width="51.79492" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell30" value="books" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#DBF0F7;fontSize=16;" vertex="1" parent="books">
+          <mxGeometry x="13" y="24.7" width="51.98438" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell31" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="books">
+          <mxGeometry x="1" y="50" width="289" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell32" value="PK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#315D84;fontSize=15.12;" vertex="1" parent="books">
+          <mxGeometry x="12" y="56.444" width="24.31602" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell33" value="isbn" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="books">
+          <mxGeometry x="86" y="53.42" width="47.58594" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell34" value="title" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="books">
+          <mxGeometry x="86" y="84.42" width="57.48242" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell35" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="books">
+          <mxGeometry x="1" y="112" width="289" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell36" value="publication_year" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="books">
+          <mxGeometry x="86" y="115.42" width="166.34375" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="readers" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="291" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="cell38" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D2E0E7;" vertex="1" parent="readers">
+          <mxGeometry x="0" y="0" width="291" height="149" as="geometry" />
+        </mxCell>
+        <mxCell id="cell39" value="" style="rounded=0;fillColor=#183550;strokeColor=none;" vertex="1" parent="readers">
+          <mxGeometry x="0" y="0" width="291" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cell40" value="Читатели" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#FFFFFF;fontSize=17;" vertex="1" parent="readers">
+          <mxGeometry x="13" y="3.15" width="75.74268" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell41" value="readers" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#DBF0F7;fontSize=16;" vertex="1" parent="readers">
+          <mxGeometry x="13" y="24.7" width="69.57812" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell42" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="readers">
+          <mxGeometry x="1" y="50" width="289" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell43" value="PK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#315D84;fontSize=15.12;" vertex="1" parent="readers">
+          <mxGeometry x="12" y="56.444" width="24.31602" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell44" value="reader_id" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="readers">
+          <mxGeometry x="86" y="53.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell45" value="full_name" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="readers">
+          <mxGeometry x="86" y="84.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell46" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="readers">
+          <mxGeometry x="1" y="112" width="289" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell47" value="UQ" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#315D84;fontSize=15.12;" vertex="1" parent="readers">
+          <mxGeometry x="12" y="118.444" width="28.24367" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell48" value="phone" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="readers">
+          <mxGeometry x="86" y="115.42" width="57.48242" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="loans" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="429" y="420" width="332" height="242" as="geometry" />
+        </mxCell>
+        <mxCell id="cell50" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#D2E0E7;" vertex="1" parent="loans">
+          <mxGeometry x="0" y="0" width="332" height="242" as="geometry" />
+        </mxCell>
+        <mxCell id="cell51" value="" style="rounded=0;fillColor=#006F69;strokeColor=none;" vertex="1" parent="loans">
+          <mxGeometry x="0" y="0" width="332" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cell52" value="Выдачи" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#FFFFFF;fontSize=17;" vertex="1" parent="loans">
+          <mxGeometry x="13" y="3.15" width="65.68213" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell53" value="loans" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#DBF0F7;fontSize=16;" vertex="1" parent="loans">
+          <mxGeometry x="13" y="24.7" width="51.98438" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell54" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="loans">
+          <mxGeometry x="1" y="50" width="330" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell55" value="PK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#315D84;fontSize=15.12;" vertex="1" parent="loans">
+          <mxGeometry x="12" y="56.444" width="24.31602" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell56" value="loan_id" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="loans">
+          <mxGeometry x="86" y="53.42" width="77.27539" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell57" value="FK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=15.12;" vertex="1" parent="loans">
+          <mxGeometry x="12" y="87.444" width="23.20859" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell58" value="reader_id" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="loans">
+          <mxGeometry x="86" y="84.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell59" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="loans">
+          <mxGeometry x="1" y="112" width="330" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell60" value="FK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=15.12;" vertex="1" parent="loans">
+          <mxGeometry x="12" y="118.444" width="23.20859" height="21.168" as="geometry" />
+        </mxCell>
+        <mxCell id="cell61" value="book_isbn" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="loans">
+          <mxGeometry x="86" y="115.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell62" value="loan_date" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="loans">
+          <mxGeometry x="86" y="146.42" width="97.06836" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell63" value="" style="rounded=0;fillColor=#F1F6F8;strokeColor=none;" vertex="1" parent="loans">
+          <mxGeometry x="1" y="174" width="330" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="cell64" value="due_date" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="loans">
+          <mxGeometry x="86" y="177.42" width="87.17188" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell65" value="actual_return_date?" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Consolas;fontStyle=0;fontColor=#172F43;fontSize=18;" vertex="1" parent="loans">
+          <mxGeometry x="86" y="208.42" width="196.0332" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell66" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="338" y="205.775" width="15.34912" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="cell67" value="0..N" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="389.35425" y="205.775" width="32.64575" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="edge68" style="edgeStyle=none;endArrow=oval;startArrow=oval;startSize=4;endSize=4;strokeColor=#50778B;strokeWidth=2;exitX=1.0;exitY=0.55932;entryX=0.0;entryY=0.55932;" edge="1" source="authors" target="book_authors" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cell69" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="836.65088" y="205.775" width="15.34912" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="cell70" value="0..N" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="768" y="205.775" width="32.64575" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="edge71" style="edgeStyle=none;endArrow=oval;startArrow=oval;startSize=4;endSize=4;strokeColor=#50778B;strokeWidth=2;exitX=0.0;exitY=0.44295;entryX=1.0;entryY=0.55932;" edge="1" source="books" target="book_authors" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cell72" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="338" y="474.775" width="15.34912" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="cell73" value="0..N" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=right;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="389.35425" y="474.775" width="32.64575" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="edge74" style="edgeStyle=none;endArrow=oval;startArrow=oval;startSize=4;endSize=4;strokeColor=#50778B;strokeWidth=2;exitX=1.0;exitY=0.51678;entryX=0.0;entryY=0.31818;" edge="1" source="readers" target="loans" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cell75" value="1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="1015" y="314.775" width="15.34912" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="cell76" value="0..N" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=14.5;" vertex="1" parent="1">
+          <mxGeometry x="768" y="474.775" width="32.64575" height="20.3" as="geometry" />
+        </mxCell>
+        <mxCell id="edge77" style="edgeStyle=none;endArrow=oval;startArrow=oval;startSize=4;endSize=4;strokeColor=#50778B;strokeWidth=2;exitX=0.50172;exitY=1.0;entryX=1.0;entryY=0.31818;" edge="1" source="books" target="loans" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="497" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cell78" value="Связь книг и авторов" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="40" y="311.05" width="181.16162" height="26.6" as="geometry" />
+        </mxCell>
+        <mxCell id="cell79" value="Многие ко многим (M:N). Каждая пара «книга — автор» уникальна." style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="40" y="340.15" width="499.10742" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell80" value="Сроки возврата" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=19;" vertex="1" parent="1">
+          <mxGeometry x="859" y="542.05" width="136.21289" height="26.6" as="geometry" />
+        </mxCell>
+        <mxCell id="cell81" value="loan_date — дата выдачи," style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="859" y="571.15" width="195.40674" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell82" value="due_date — плановый возврат," style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="859" y="593.15" width="233.64844" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell83" value="actual_return_date — фактический." style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="859" y="615.15" width="261.68848" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell84" value="До возврата это поле равно NULL." style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="859" y="637.15" width="253.13037" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell85" value="" style="rounded=0;fillColor=#E7F5F1;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="694" width="1110" height="63" as="geometry" />
+        </mxCell>
+        <mxCell id="cell86" value="Ограничение" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="58" y="713.1" width="111.68457" height="25.2" as="geometry" />
+        </mxCell>
+        <mxCell id="cell87" value="На один ISBN приходится один экземпляр. У него может быть много выдач в истории и только одна активная." style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#172F43;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="205" y="714.15" width="806.82568" height="23.8" as="geometry" />
+        </mxCell>
+        <mxCell id="cell88" value="" style="rounded=0;fillColor=#D2E0E7;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="784" width="1110" height="1.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell89" value="PK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="797.2" width="25.26562" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell90" value="первичный ключ" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="74" y="797.2" width="122.61719" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell91" value="FK" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="241" y="797.2" width="24.09375" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell92" value="внешний ключ" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="275" y="797.2" width="107.9375" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell93" value="UQ" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="424" y="797.2" width="29.42188" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell94" value="уникальное поле" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="458" y="797.2" width="124.67188" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell95" value="?" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="632" y="797.2" width="15.41406" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell96" value="допускает NULL" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="666" y="797.2" width="114.60938" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell97" value="0..1" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="809" y="797.2" width="32.76562" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell98" value="ноль или один" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="843" y="797.2" width="107.9375" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell99" value="0..N" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=1;fontColor=#006F69;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="990" y="797.2" width="35.19531" height="22.4" as="geometry" />
+        </mxCell>
+        <mxCell id="cell100" value="ноль и более" style="text;html=0;strokeColor=none;fillColor=none;verticalAlign=middle;align=left;spacing=0;fontFamily=Calibri;fontStyle=0;fontColor=#466175;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1024" y="797.2" width="97.60156" height="22.4" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
