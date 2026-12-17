@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru" data-storage="local">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заметки</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/editor.min.js"></script>
+  <script defer src="examples.js"></script>
+  <script defer src="storage.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <aside class="rail" aria-label="Меню">
+    <button id="menu" title="Список заметок" aria-label="Список заметок" aria-controls="panel"><svg aria-hidden="true"><use href="#Menu"></use></svg></button>
+    <button id="create" title="Новая заметка" aria-label="Новая заметка"><svg aria-hidden="true"><use href="#Plus"></use></svg></button>
+    <button id="settings" title="Настройки" aria-label="Настройки"><svg aria-hidden="true"><use href="#Settings"></use></svg></button>
+  </aside>
+
+  <aside id="panel" aria-label="Заметки">
+    <div class="top controls">
+      <label class="sorting">
+        <select id="sort" aria-label="Сортировка">
+          <option value="recent">Сначала новые</option>
+          <option value="old">Сначала старые</option>
+          <option value="abc">По алфавиту</option>
+        </select>
+        <svg aria-hidden="true"><use href="#ChevronDown"></use></svg>
+      </label>
+      <label class="search">
+        <input type="search" id="search" aria-label="Поиск заметок" placeholder="Поиск заметок">
+        <svg aria-hidden="true"><use href="#Search"></use></svg>
+      </label>
+    </div>
+    <div id="list"></div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <button id="back" title="Предыдущая заметка" aria-label="Предыдущая заметка"><svg aria-hidden="true"><use href="#ChevronLeft"></use></svg></button>
+      <button id="next" title="Следующая заметка" aria-label="Следующая заметка"><svg aria-hidden="true"><use href="#ChevronRight"></use></svg></button>
+      <span id="status" role="status"></span>
+      <button id="retry" hidden>Повторить</button>
+      <span class="divider"></span>
+      <button id="delete" title="Удалить заметку" aria-label="Удалить заметку"><svg aria-hidden="true"><use href="#Trash2"></use></svg></button>
+    </header>
+
+    <div class="toolbar" role="toolbar" aria-label="Форматирование текста">
+      <button data-tool="heading1" title="Заголовок" aria-label="Заголовок"><svg aria-hidden="true"><use href="#Heading1"></use></svg></button>
+      <button data-tool="heading2" title="Подзаголовок" aria-label="Подзаголовок"><svg aria-hidden="true"><use href="#Heading2"></use></svg></button>
+      <span class="divider"></span>
+      <button data-tool="bulletList" title="Маркированный список" aria-label="Маркированный список"><svg aria-hidden="true"><use href="#List"></use></svg></button>
+      <button data-tool="orderedList" title="Нумерованный список" aria-label="Нумерованный список"><svg aria-hidden="true"><use href="#ListOrdered"></use></svg></button>
+      <span class="divider"></span>
+      <select id="size" title="Размер шрифта" aria-label="Размер шрифта">
+        <option>10 pt</option>
+        <option selected>12 pt</option>
+        <option>14 pt</option>
+        <option>16 pt</option>
+        <option>18 pt</option>
+        <option>24 pt</option>
+        <option>32 pt</option>
+      </select>
+      <span class="divider"></span>
+      <label class="color" title="Цвет текста"><svg aria-hidden="true"><use href="#Baseline"></use></svg><input type="color" id="color" aria-label="Цвет текста" value="#26232e"></label>
+      <button data-tool="bold" title="Полужирный (Ctrl+B)" aria-label="Полужирный (Ctrl+B)"><svg aria-hidden="true"><use href="#Bold"></use></svg></button>
+      <button data-tool="italic" title="Курсив (Ctrl+I)" aria-label="Курсив (Ctrl+I)"><svg aria-hidden="true"><use href="#Italic"></use></svg></button>
+      <button data-tool="underline" title="Подчёркнутый (Ctrl+U)" aria-label="Подчёркнутый (Ctrl+U)"><svg aria-hidden="true"><use href="#Underline"></use></svg></button>
+      <span class="divider"></span>
+      <button data-tool="left" title="По левому краю" aria-label="По левому краю"><svg aria-hidden="true"><use href="#AlignLeft"></use></svg></button>
+      <button data-tool="center" title="По центру" aria-label="По центру"><svg aria-hidden="true"><use href="#AlignCenter"></use></svg></button>
+      <button data-tool="right" title="По правому краю" aria-label="По правому краю"><svg aria-hidden="true"><use href="#AlignRight"></use></svg></button>
+      <span class="divider"></span>
+      <button data-tool="highlight" title="Выделить маркером" aria-label="Выделить маркером"><svg aria-hidden="true"><use href="#Highlighter"></use></svg></button>
+    </div>
+
+    <div id="scroll">
+      <article id="paper" hidden>
+        <time id="date"></time>
+        <textarea id="title" rows="1" maxlength="180" aria-label="Заголовок заметки" placeholder="Без названия"></textarea>
+        <div id="editor"></div>
+      </article>
+      <div id="empty" hidden>
+        <svg aria-hidden="true"><use href="#NotebookPen"></use></svg>
+        <h2>Пока нет заметок</h2>
+        <button id="first">Создать заметку</button>
+      </div>
+    </div>
+
+    <footer>
+      <button id="reset" title="Вернуть масштаб 100%" aria-label="Вернуть масштаб 100%">100%</button>
+      <button id="minus" title="Уменьшить" aria-label="Уменьшить"><svg aria-hidden="true"><use href="#Minus"></use></svg></button>
+      Масштаб
+      <button id="plus" title="Увеличить" aria-label="Увеличить"><svg aria-hidden="true"><use href="#Plus"></use></svg></button>
+      <button id="expand" title="Развернуть редактор" aria-label="Развернуть редактор"><svg aria-hidden="true"><use href="#Maximize2"></use></svg></button>
+    </footer>
+  </main>
+
+  <dialog id="confirm">
+    <form method="dialog">
+      <h2>Удалить заметку?</h2>
+      <p id="deleteTitle"></p>
+      <div class="buttons">
+        <button value="cancel" autofocus>Отмена</button>
+        <button value="ok" id="accept">Удалить</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="prefs">
+    <form method="dialog">
+      <h2>Настройки</h2>
+      <label><input id="dark" type="checkbox"> Тёмная тема</label>
+      <label><input id="preview" type="checkbox" checked> Показывать начало текста в списке</label>
+      <p id="storageMode"></p>
+      <div class="buttons"><button value="ok">Готово</button></div>
+    </form>
+  </dialog>
+
+  <!-- Значки Lucide. Условия использования в vendor/LUCIDE-LICENSE.txt -->
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="Minimize2" viewBox="0 0 24 24"><path d="m14 10 7-7"/><path d="M20 10h-6V4"/><path d="m3 21 7-7"/><path d="M4 14h6v6"/></symbol>
+    <symbol id="Maximize2" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
+    <symbol id="Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="Plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="Settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="ChevronLeft" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="Trash2" viewBox="0 0 24 24"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="Heading1" viewBox="0 0 24 24"><path d="M4 12h8"/><path d="M4 18V6"/><path d="M12 18V6"/><path d="m17 12 3-2v8"/></symbol>
+    <symbol id="Heading2" viewBox="0 0 24 24"><path d="M4 12h8"/><path d="M4 18V6"/><path d="M12 18V6"/><path d="M21 18h-4c0-4 4-3 4-6 0-1.5-2-2.5-4-1"/></symbol>
+    <symbol id="List" viewBox="0 0 24 24"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></symbol>
+    <symbol id="ListOrdered" viewBox="0 0 24 24"><path d="M11 5h10"/><path d="M11 12h10"/><path d="M11 19h10"/><path d="M4 4h1v5"/><path d="M4 9h2"/><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02"/></symbol>
+    <symbol id="Baseline" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="m6 16 6-12 6 12"/><path d="M8 12h8"/></symbol>
+    <symbol id="Bold" viewBox="0 0 24 24"><path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8"/></symbol>
+    <symbol id="Italic" viewBox="0 0 24 24"><line x1="19" x2="10" y1="4" y2="4"/><line x1="14" x2="5" y1="20" y2="20"/><line x1="15" x2="9" y1="4" y2="20"/></symbol>
+    <symbol id="Underline" viewBox="0 0 24 24"><path d="M6 4v6a6 6 0 0 0 12 0V4"/><line x1="4" x2="20" y1="20" y2="20"/></symbol>
+    <symbol id="AlignLeft" viewBox="0 0 24 24"><path d="M21 5H3"/><path d="M15 12H3"/><path d="M17 19H3"/></symbol>
+    <symbol id="AlignCenter" viewBox="0 0 24 24"><path d="M21 5H3"/><path d="M17 12H7"/><path d="M19 19H5"/></symbol>
+    <symbol id="AlignRight" viewBox="0 0 24 24"><path d="M21 5H3"/><path d="M21 12H9"/><path d="M21 19H7"/></symbol>
+    <symbol id="Highlighter" viewBox="0 0 24 24"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></symbol>
+    <symbol id="NotebookPen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"/><path d="M2 6h4"/><path d="M2 10h4"/><path d="M2 14h4"/><path d="M2 18h4"/><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/></symbol>
+    <symbol id="Minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  </svg>
+</body>
+</html>
